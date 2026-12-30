@@ -1,0 +1,24 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Currency Converter</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="data">
+           <p id="from"><select id="selectfrom"></select> <img id="flagfrom"></p>
+           <p id="tosymbol">TO</p>
+           <p id="to"><select id="selectto"></select> <img id="flagto"></p>
+        </div>
+           <input id="amountin" type="number" placeholder="Enter Amount">
+           <p id="amountout">Result Amount</p>
+        <div id="controls">
+           <p id="rate">Exchange Rate</p>
+           <p id="calculate"><button id="calcbtn">Calculate Amount</button></p>
+           <p id="reset"><button id="resetbtn">Reset</button></p>
+        </div>
+        <script src="code.js"></script>
+        <script src="logic.js"></script>
+    </body>
+</html>

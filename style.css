@@ -1,0 +1,38 @@
+#data {border:2px solid black; height:40%; width:90%; text-align:center; margin: 5% 5% 0 5%;}
+#from, #to{display:flex; justify-content:space-around;}
+#tosymbol{border: 2px solid black; border-radius:50%; width:10%; margin: 2% 45% 2% 45%; background-color:rgb(95, 95, 166);}
+#data{background-color:skyblue;}
+#amountin, #amountout{text-align:center; display:inline-block; width: 90%; border:2px solid black; margin: 2% 5% 0 5%}
+#controls {height:30%; width:90%; text-align:center; margin: 0% 5% 0 5%;}
+#rate, #calculate #reset{width:100%; margin: 2% 0% 2% 0%;}
+#calcbtn, #resetbtn{width:100%;}
+#calcbtn, #resetbtn, #rate{border:2px solid black}
+select{display:inline-block;;height: 50%;}
+#amountin{background-color:rgb(234, 210, 210);}
+#amountout{background-color:yellow;}
+#rate{background-color:rgb(126, 152, 126);}
+#calcbtn{background-color:rgb(103, 103, 226);}
+#resetbtn{background-color:rgb(176, 81, 81);}
+*{border-radius:20%;}
+#amountin:hover, #calcbtn:hover, #resetbtn:hover{border: 3px solid white;}
+
+
+@media(max-width:600px){
+#data {border:2px solid black; height:40%; width:90%; text-align:center; margin: 15% 5% 0 5%;}
+#from, #to{display:flex; justify-content:space-around;}
+#tosymbol{border: 2px solid black; border-radius:50%; width:10%; margin: 2% 45% 2% 45%; background-color:rgb(95, 95, 166);}
+#data{background-color:skyblue;}
+#amountin, #amountout{text-align:center; display:inline-block; width: 90%; border:2px solid black; margin: 2% 5% 0 5%}
+#controls {height:30%; width:90%; text-align:center; margin: 0% 5% 0 5%;}
+#rate, #calculate #reset{width:100%; margin: 2% 0% 2% 0%;}
+#calcbtn, #resetbtn{width:100%;}
+#calcbtn, #resetbtn, #rate{border:2px solid black}
+select{display:inline-block;;height: 50%;}
+#amountin{background-color:rgb(234, 210, 210);}
+#amountout{background-color:yellow;}
+#rate{background-color:rgb(126, 152, 126);}
+#calcbtn{background-color:rgb(103, 103, 226);}
+#resetbtn{background-color:rgb(176, 81, 81);}
+*{border-radius:20%;}
+#amountin:hover, #calcbtn:hover, #resetbtn:hover{border: 3px solid white;}
+}
